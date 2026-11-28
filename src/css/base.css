@@ -68,6 +68,10 @@ h5,
 h6 {
 	font-family: serif;
 	color: var(--foreground-color-titles);
+	background-color: var(--foreground-color-titles);
+	background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAAtJREFUeJxj+A8GABTyBfukDXxeAAAAAElFTkSuQmCC");
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
 	transition: var(--transition--color), var(--transition--font-weight);
 }
 h1 {
@@ -345,6 +349,7 @@ footer > a ~ a::before {
 :root {
 	font-size: 18px;
 	color-scheme: light dark;
+	dynamic-range-limit: no-limit;
 	--body-max-width: min(calc(100vw - 2em), 40em);
 	--transition--background-color: background-color 350ms;
 	--transition--font-weight: font-weight 350ms;

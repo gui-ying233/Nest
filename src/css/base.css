@@ -68,11 +68,20 @@ h5,
 h6 {
 	font-family: serif;
 	color: var(--foreground-color-titles);
-	background-color: var(--foreground-color-titles);
-	background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAAtJREFUeJxj+A8GABTyBfukDXxeAAAAAElFTkSuQmCC");
-	background-clip: text;
-	-webkit-text-fill-color: transparent;
 	transition: var(--transition--color), var(--transition--font-weight);
+}
+@media (dynamic-range: high) {
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		background-color: var(--foreground-color-titles);
+		background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAAtJREFUeJxj+A8GABTyBfukDXxeAAAAAElFTkSuQmCC");
+		background-clip: text;
+		-webkit-text-fill-color: transparent;
+	}
 }
 h1 {
 	margin-block: 2.4em 0;

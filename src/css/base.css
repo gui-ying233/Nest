@@ -70,7 +70,7 @@ h6 {
 	color: var(--foreground-color-titles);
 	transition: var(--transition--color), var(--transition--font-weight);
 }
-@media (dynamic-range: high) {
+@media (prefers-color-scheme: dark) and (dynamic-range: high) {
 	h1,
 	h2,
 	h3,
